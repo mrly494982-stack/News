@@ -1,0 +1,27 @@
+{
+  "dart.flutterSdkPath": "D:\\flutter",
+  "dart.env": {
+    "ANDROID_HOME": "D:\\Android\\Sdk",
+    "ANDROID_SDK_ROOT": "D:\\Android\\Sdk",
+    "ANDROID_AVD_HOME": "D:\\Android\\avd",
+    "GRADLE_USER_HOME": "D:\\Android\\.gradle",
+    "JAVA_HOME": "D:\\Android\\jdk"
+  },
+  "terminal.integrated.env.windows": {
+    "ANDROID_HOME": "D:\\Android\\Sdk",
+    "ANDROID_SDK_ROOT": "D:\\Android\\Sdk",
+    "ANDROID_AVD_HOME": "D:\\Android\\avd",
+    "GRADLE_USER_HOME": "D:\\Android\\.gradle",
+    "JAVA_HOME": "D:\\Android\\jdk",
+    "Path": "D:\\flutter\\bin;D:\\Android\\jdk\\bin;D:\\Android\\Sdk\\platform-tools;D:\\Android\\Sdk\\emulator;D:\\Android\\Sdk\\cmdline-tools\\latest\\bin;${env:Path}"
+  },
+  "editor.formatOnSave": true,
+  "[dart]": {
+    "editor.rulers": [80],
+    "editor.selectionHighlight": false,
+    "editor.suggest.snippetsPreventQuickSuggestions": false,
+    "editor.suggestSelection": "first",
+    "editor.tabCompletion": "onlySnippets",
+    "editor.wordBasedSuggestions": "off"
+  }
+}
